@@ -1,0 +1,24 @@
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Logs
+*.log
+error_log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Storage (mantener estructura pero no archivos)
+www/storage/**/*
+!www/storage/.gitkeep
+!www/storage/**/.gitkeep
+
+

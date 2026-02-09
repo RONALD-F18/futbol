@@ -1,0 +1,8 @@
+.columna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.columna a {
+    text-decoration: none;
+}

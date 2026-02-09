@@ -1,0 +1,15 @@
+# Este archivo es opcional, puedes copiarlo como docker-compose.override.yml
+# para personalizar la configuración sin modificar docker-compose.yml
+
+version: '3.8'
+
+services:
+  web:
+    environment:
+      - DB_HOST=db
+      - DB_USER=root
+      - DB_PASS=root
+      - DB_NAME=zizufc_fcloud
+      - DOCKER_CONTAINER=true
+
+

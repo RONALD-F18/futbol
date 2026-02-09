@@ -1,0 +1,9 @@
+RewriteEngine on
+
+#Options -Indexes 
+#ErrorDocument 403 /academia/src/view/public/404.php
+
+#Redireccionamiento
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [NC,L,QSA]
